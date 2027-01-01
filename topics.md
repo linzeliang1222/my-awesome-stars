@@ -339,7 +339,7 @@
 - [tt-a1i/archify](https://github.com/tt-a1i/archify) - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso
 - [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) - AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics
 - [garrytan/gstack](https://github.com/garrytan/gstack) - Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
-- [lili-luo/aicoding-cookbook](https://github.com/lili-luo/aicoding-cookbook) - Practical cookbook of MCP setup assets, reusable agent skills, and helper scripts for AI coding workflows (Claude Code, Codex CLI, Augment).
+- [lili-luo/aicoding-cookbook](https://github.com/lili-luo/aicoding-cookbook) - Practical cookbook of reusable Agent Skills, composable Rules, and MCP setup assets across harnesses (DeepSeek Harness, Codex CLI, Claude Code) and model families.
 - [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) - A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
 - [xixu-me/xget](https://github.com/xixu-me/xget) - Ultra-high-performance, secure, all-in-one acceleration engine for developer resources
 - [dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload) - 自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili
@@ -985,7 +985,7 @@
 - [OpenCoworkAI/open-codesign](https://github.com/OpenCoworkAI/open-codesign) - Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MI
 - [motiful/cc-gateway](https://github.com/motiful/cc-gateway) - AI API identity gateway — reverse proxy that normalizes device fingerprints and telemetry for privacy-preserving API proxying
 - [golutra/golutra](https://github.com/golutra/golutra) - Multi-agent AI orchestration platform for automation, workflows, and developer tools. Golutra transforms Codex, Claude Code, and OpenClaw into a unified agent system with parallel execution, task orch
-- [lili-luo/aicoding-cookbook](https://github.com/lili-luo/aicoding-cookbook) - Practical cookbook of MCP setup assets, reusable agent skills, and helper scripts for AI coding workflows (Claude Code, Codex CLI, Augment).
+- [lili-luo/aicoding-cookbook](https://github.com/lili-luo/aicoding-cookbook) - Practical cookbook of reusable Agent Skills, composable Rules, and MCP setup assets across harnesses (DeepSeek Harness, Codex CLI, Claude Code) and model families.
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Teams-first Multi-agent orchestration for Claude Code
 - [PenglongHuang/chinese-novelist-skill](https://github.com/PenglongHuang/chinese-novelist-skill) - 🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 agent harness｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI novel writing skill
@@ -1292,7 +1292,7 @@
 - [Syngnat/GoNavi](https://github.com/Syngnat/GoNavi) - High-performance multi-data-source database client — ~30MB, AI & MCP ready, zero Electron bloat. | 高性能多数据源数据库客户端：约 30MB，AI 与 MCP 就绪，告别 Electron 膨胀。
 - [canarybyte/veridrop](https://github.com/canarybyte/veridrop) - 在线检测：veridrop.app｜AI API 中转站检测工具：Claude 中转站检测、OpenAI 中转站检测、Gemini 中转站检测，中转站真伪检测、长上下文验证、思维签名验证、中转站红黑榜，自托管开源。
 - [golutra/golutra](https://github.com/golutra/golutra) - Multi-agent AI orchestration platform for automation, workflows, and developer tools. Golutra transforms Codex, Claude Code, and OpenClaw into a unified agent system with parallel execution, task orch
-- [lili-luo/aicoding-cookbook](https://github.com/lili-luo/aicoding-cookbook) - Practical cookbook of MCP setup assets, reusable agent skills, and helper scripts for AI coding workflows (Claude Code, Codex CLI, Augment).
+- [lili-luo/aicoding-cookbook](https://github.com/lili-luo/aicoding-cookbook) - Practical cookbook of reusable Agent Skills, composable Rules, and MCP setup assets across harnesses (DeepSeek Harness, Codex CLI, Claude Code) and model families.
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [nguyenphutrong/quotio](https://github.com/nguyenphutrong/quotio) - Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that unifies your Claude, Gemini, OpenAI, Qwen, and Antigravity subscriptions – with real-time quota tracking and smart auto-
 - [cocojojo5213/Dev-Janitor](https://github.com/cocojojo5213/Dev-Janitor) - Cross-platform desktop app for cleaning development artifacts, managing local developer tools, and checking common environment issues.
@@ -1372,6 +1372,7 @@
 - [homarr-labs/dashboard-icons](https://github.com/homarr-labs/dashboard-icons) - 3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.
 - [TWO-ICE/Awesome-NAS-Docker](https://github.com/TWO-ICE/Awesome-NAS-Docker) - 一个专注于 NAS 和 Docker 部署的开源项目合集，覆盖 AI、开发、数据管理、多媒体、运维等场景，提供一键式部署指南和实用教程，让 NAS 变身全能生产力工具！
 - [vikiboss/60s](https://github.com/vikiboss/60s) - ⏰ 60s API 免费接口。每天 60 秒看世界、B站/微博/抖音/知乎热搜、金价、油价、天气、翻译、壁纸、Epic 游戏、二维码｜一系列 高质量、开源、可靠、全球 CDN 加速 的开放 API 集合，支持 Docker / Deno / Bun / Cloudflare Workers / Node.js 部署
+- [fish2018/pansou](https://github.com/fish2018/pansou) - PanSou 是一款基于 Rust 构建的高性能、轻量级、可扩展的开源网盘资源聚合搜索引擎。支持 Telegram 多频道与多插件并发搜索，集成智能排序去重、多级缓存、网盘分类、媒体标签识别及链接有效性检测。提供标准化 API，支持 Docker 一键部署，开箱即用。仅供学习研究，请勿用于商业盈利
 - [snowlyg/iris-admin](https://github.com/snowlyg/iris-admin) - Web admin  for go framework [gin/iris]
 - [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) - ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报
 - [kaaanata/derper-docker](https://github.com/kaaanata/derper-docker) - tailscale‘s selfhosted derp-server docker image
@@ -1476,7 +1477,7 @@
 
 ## electron 
 
-- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - Infinite Gen N · Antigravity Armor v4.0.6 (EN/中文) · Zero-Disk-Patch CLOUD_CODE_URL + Multi-Core Engine + Sidebar Console + Antigravity 2.43.1+ (Win/macOS/Linux/Termux/CLI)
+- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 v4.0.7 · Antigravity 2.43.1 破甲系统（永久开源，非商业）：七层装甲 + 原生侧边栏控制面板 + 全栈防拦截 + 可回滚可升级。下载见 Releases
 - [Silas-02/refined-antigravity](https://github.com/Silas-02/refined-antigravity) - Refined Antigravity：Google Antigravity 桌面客户端增强（原简体中文汉化项目，正在深度重构，新功能敬请期待）
 - [makecindy/cindy](https://github.com/makecindy/cindy) - Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。
 - [blueberrycongee/CursorLens](https://github.com/blueberrycongee/CursorLens) - Create stunning screen recordings for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.
@@ -2456,7 +2457,7 @@
 - [DEEIX-AI/DEEIX-Chat](https://github.com/DEEIX-AI/DEEIX-Chat) - An enterprise AI workspace for model routing, multimodal chat, files, tools, billing, identity, and operations.
 - [veyliss/ai-localbase](https://github.com/veyliss/ai-localbase) - 一个本地优先的AI知识库系统（RAG），用于把本地文档接入辅导搜索与大模型对话流程。目前支持md、txt、pdf（文本）、xlsx、cvs类型。支持mcp服务
 - [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI featu
-- [lili-luo/aicoding-cookbook](https://github.com/lili-luo/aicoding-cookbook) - Practical cookbook of MCP setup assets, reusable agent skills, and helper scripts for AI coding workflows (Claude Code, Codex CLI, Augment).
+- [lili-luo/aicoding-cookbook](https://github.com/lili-luo/aicoding-cookbook) - Practical cookbook of reusable Agent Skills, composable Rules, and MCP setup assets across harnesses (DeepSeek Harness, Codex CLI, Claude Code) and model families.
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [aahl/mcp-vods](https://github.com/aahl/mcp-vods) - 📺 MCP Server for Binge-watch / MoonTV / LunaTV. 一个用于追剧/追番的MCP服务器，为AI提供搜索影视播放地址的能力，并支持在小米电视上直接播放
 - [limecloud/lime](https://github.com/limecloud/lime) - Full-stack AI agent for coding, files, terminals, tools, research, content, multimodal work, and multi-agent workflows.
@@ -2767,7 +2768,7 @@
 
 ## open-source 
 
-- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - Infinite Gen N · Antigravity Armor v4.0.6 (EN/中文) · Zero-Disk-Patch CLOUD_CODE_URL + Multi-Core Engine + Sidebar Console + Antigravity 2.43.1+ (Win/macOS/Linux/Termux/CLI)
+- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 v4.0.7 · Antigravity 2.43.1 破甲系统（永久开源，非商业）：七层装甲 + 原生侧边栏控制面板 + 全栈防拦截 + 可回滚可升级。下载见 Releases
 - [docusealco/docuseal](https://github.com/docusealco/docuseal) - Open source DocuSign alternative. Create, fill, and sign digital documents ✍️
 - [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) - 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, 
 - [chen2he/orange-cloud](https://github.com/chen2he/orange-cloud) - Open-source native Cloudflare client for iPhone, iPad, Apple Watch, Android & HarmonyOS, with OAuth sign-in. No longer on the App Store or Google Play; see the notice in the README.
@@ -3173,7 +3174,6 @@
 - [ycyy/Nano-Banana-Supermarket](https://github.com/ycyy/Nano-Banana-Supermarket) - Nano Banana 超市，根据模板一键生成图片。
 - [Pimzino/spec-workflow-mcp](https://github.com/Pimzino/spec-workflow-mcp) - A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for
 - [LiJunYi2/WeChat-Split](https://github.com/LiJunYi2/WeChat-Split) - Mac 端微信4.0 以上版本多开
-- [fish2018/pansou](https://github.com/fish2018/pansou) - PanSou是一款高性能的网盘资源搜索API服务，支持TG频道和插件搜索。系统设计以性能和可扩展性为核心，支持多频道多插件并发搜索、结果智能排序和网盘类型分类。docker集成前后端，一键启动，开箱即用。仅供学习研究，请勿以各种形式用于盈利目的。 https://t.me/s/webhtv
 - [1e0n/droid2api](https://github.com/1e0n/droid2api) - 
 - [linkedlist771/SoraWatermarkCleaner](https://github.com/linkedlist771/SoraWatermarkCleaner) - The fastest and highest-quality deep learning powered Sora2 watermark cleaner.
 - [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome) - Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, cont
@@ -3481,7 +3481,7 @@
 - [juewuy/ShellCrash](https://github.com/juewuy/ShellCrash) - Run sing-box/mihomo as client in shell
 - [openresty/openresty](https://github.com/openresty/openresty) - High Performance Web Platform Based on Nginx and LuaJIT
 - [imsyy/DailyHot](https://github.com/imsyy/DailyHot) - DailyHot 今日热榜前端页面 | API：https://github.com/imsyy/DailyHotApi
-- [unixhot/waf](https://github.com/unixhot/waf) - 使用Nginx+Lua实现的WAF（版本v1.0）
+- [unixhot/opswaf](https://github.com/unixhot/opswaf) - OpsWAF：Lightweight single-node WAF
 - [VaalaCat/frp-panel](https://github.com/VaalaCat/frp-panel) - a multi node frp webui and for https://github.com/fatedier/frp server and client management, which makes this project a Cloudflare Tunnel/Tailscale Funnel/Ngork platform and agent open source alternat
 - [dromara/neutrino-proxy](https://github.com/dromara/neutrino-proxy) - 中微子代理（内网穿透）
 - [kingwrcy/moments](https://github.com/kingwrcy/moments) - 极简朋友圈
@@ -3997,6 +3997,7 @@
 
 - [Evil0ctal/Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) - 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and w
 - [Icinga/icinga2](https://github.com/Icinga/icinga2) - The core of our monitoring platform with a powerful configuration language and REST API.
+- [fish2018/pansou](https://github.com/fish2018/pansou) - PanSou 是一款基于 Rust 构建的高性能、轻量级、可扩展的开源网盘资源聚合搜索引擎。支持 Telegram 多频道与多插件并发搜索，集成智能排序去重、多级缓存、网盘分类、媒体标签识别及链接有效性检测。提供标准化 API，支持 Docker 一键部署，开箱即用。仅供学习研究，请勿用于商业盈利
 - [darrenburns/posting](https://github.com/darrenburns/posting) - The modern API client that lives in your terminal.
 - [httpie/cli](https://github.com/httpie/cli) - 🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.
 - [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) - Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia
@@ -4006,7 +4007,7 @@
 
 ## reverse-engineering 
 
-- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - Infinite Gen N · Antigravity Armor v4.0.6 (EN/中文) · Zero-Disk-Patch CLOUD_CODE_URL + Multi-Core Engine + Sidebar Console + Antigravity 2.43.1+ (Win/macOS/Linux/Termux/CLI)
+- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 v4.0.7 · Antigravity 2.43.1 破甲系统（永久开源，非商业）：七层装甲 + 原生侧边栏控制面板 + 全栈防拦截 + 可回滚可升级。下载见 Releases
 - [Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer) - 全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   |  All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & M
 
 ## ruby 
@@ -4023,6 +4024,7 @@
 - [cocojojo5213/Dev-Janitor](https://github.com/cocojojo5213/Dev-Janitor) - Cross-platform desktop app for cleaning development artifacts, managing local developer tools, and checking common environment issues.
 - [Laliet/cc-switch-web](https://github.com/Laliet/cc-switch-web) - ⭐️ A cross-platform web-based All-in-One assistant tool for Claude Code, Codex & Gemini CLI, based on CC Switch.
 - [lanyeeee/jmcomic-downloader](https://github.com/lanyeeee/jmcomic-downloader) - 禁漫天堂 18comic.vip jmcomic 18comic 的多线程下载器，带图形界面 带收藏夹 免费下载收费的漫画，已打包exe 下载速度飞快
+- [fish2018/pansou](https://github.com/fish2018/pansou) - PanSou 是一款基于 Rust 构建的高性能、轻量级、可扩展的开源网盘资源聚合搜索引擎。支持 Telegram 多频道与多插件并发搜索，集成智能排序去重、多级缓存、网盘分类、媒体标签识别及链接有效性检测。提供标准化 API，支持 Docker 一键部署，开箱即用。仅供学习研究，请勿用于商业盈利
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
 - [winfunc/opcode](https://github.com/winfunc/opcode) - A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more.
 - [kamjin3086/chatless](https://github.com/kamjin3086/chatless) - 💻一款简洁实用轻量级的本地AI对话客户端，采用Tauri2.0和Next.js编写  A simple, practical, and lightweight local AI chat client, written in Tauri 2.0 & Next.js.
@@ -4440,6 +4442,7 @@
 - [z-mio/sticker-finder](https://github.com/z-mio/sticker-finder) - 一个Telegram贴纸搜索机器人，节省寻找贴纸的时间
 - [SideCloudGroup/BetterForward](https://github.com/SideCloudGroup/BetterForward) - Designed for better message forwarding in Telegram.
 - [yincongcyincong/MuseBot](https://github.com/yincongcyincong/MuseBot) - Agent for Telegram, Discord, Slack, Lark（飞书），dingding（钉钉）, 企业微信, QQ, 微信（wechat）
+- [fish2018/pansou](https://github.com/fish2018/pansou) - PanSou 是一款基于 Rust 构建的高性能、轻量级、可扩展的开源网盘资源聚合搜索引擎。支持 Telegram 多频道与多插件并发搜索，集成智能排序去重、多级缓存、网盘分类、媒体标签识别及链接有效性检测。提供标准化 API，支持 Docker 一键部署，开箱即用。仅供学习研究，请勿用于商业盈利
 - [itgoyo/TelegramGroup](https://github.com/itgoyo/TelegramGroup) - 2026最新悄咪咪收集的10000+个Telegram群和频道合集，附全网最有趣好用的机器人BOT🤖，聚合电报导航、电报推荐各种高质量站点。
 - [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X) - The main repository of Telegram X — official alternative Telegram client for Android.
 - [AboutRSS/ALL-about-RSS](https://github.com/AboutRSS/ALL-about-RSS) - A list of RSS related stuff: tools, services, communities and tutorials, etc.
@@ -4834,7 +4837,7 @@
 
 ## windows 
 
-- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - Infinite Gen N · Antigravity Armor v4.0.6 (EN/中文) · Zero-Disk-Patch CLOUD_CODE_URL + Multi-Core Engine + Sidebar Console + Antigravity 2.43.1+ (Win/macOS/Linux/Termux/CLI)
+- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 v4.0.7 · Antigravity 2.43.1 破甲系统（永久开源，非商业）：七层装甲 + 原生侧边栏控制面板 + 全栈防拦截 + 可回滚可升级。下载见 Releases
 - [Silas-02/refined-antigravity](https://github.com/Silas-02/refined-antigravity) - Refined Antigravity：Google Antigravity 桌面客户端增强（原简体中文汉化项目，正在深度重构，新功能敬请期待）
 - [Minireel/HGhub](https://github.com/Minireel/HGhub) - Plug-in media player
 - [latentide/wechat-extract-skill](https://github.com/latentide/wechat-extract-skill) - 把本机微信聊天记录取出来交给 Agent：导出/检索私聊、群聊、联系人与群成员。自带可解微信 4.1+ 的工具本体（上游公开分支只有已失效的内存扫描）。
