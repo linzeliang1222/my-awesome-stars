@@ -568,13 +568,13 @@
 
 ## JavaScript 
 
-- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 v4.0.7 · Antigravity 2.43.1 破甲系统（永久开源，非商业）：七层装甲 + 原生侧边栏控制面板 + 全栈防拦截 + 可回滚可升级。下载见 Releases
+- [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) - 无限N代反重力破甲 v4.0.9 · Antigravity 2.43.1 破甲系统（永久开源，非商业）：七层装甲 + 原生侧边栏控制面板 + 全栈防拦截 + 可回滚可升级。下载见 Releases
 - [HoneyMeta/ccfingerprint](https://github.com/HoneyMeta/ccfingerprint) - 🔍 AI Model Identity Fingerprinting – detect model downgrades with capability probes + deterministic local scoring | AI 模型身份指纹识别：能力探针 + 本地确定性评分，检测模型降智/偷换
 - [Silas-02/refined-antigravity](https://github.com/Silas-02/refined-antigravity) - Refined Antigravity：Google Antigravity 桌面客户端增强（原简体中文汉化项目，正在深度重构，新功能敬请期待）
 - [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) - Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.
 - [VII-Cae/hyalite--liquid-glass](https://github.com/VII-Cae/hyalite--liquid-glass) - Real refraction liquid glass for the web: SDF lens maps + SVG displacement + backdrop-filter. One file, no WebGL.
 - [xqy2006/ModelTrace](https://github.com/xqy2006/ModelTrace) - 主动探测模型归因
-- [tt-a1i/archify](https://github.com/tt-a1i/archify) - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code,
 - [Blackwindow6/linuxdo-wecom-ui](https://github.com/Blackwindow6/linuxdo-wecom-ui) - Linux DO 企业微信 5.x IM 外观油猴脚本
 - [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin) - Codex Dream Skin
 - [tiagozip/cap](https://github.com/tiagozip/cap) - the open-source, privacy-friendly CAPTCHA you host yourself. bots and AI agents out, people in.
